@@ -146,10 +146,10 @@ class SensorToolViewModelTest {
         advanceUntilIdle()
         assertTrue(fakeGnss.subscribed)
 
-        gnssFlow.emit(GnssSnapshot(hasFix = true, latitude = 50.0755, longitude = 14.4378))
+        gnssFlow.emit(GnssSnapshot(hasFix = true, latitude = 35.6762, longitude = 139.6503))
         advanceUntilIdle()
         assertTrue(vm.uiState.value.snapshot.hasFix)
-        assertEquals(50.0755, vm.uiState.value.snapshot.latitude, 0.0001)
+        assertEquals(35.6762, vm.uiState.value.snapshot.latitude, 0.0001)
     }
 
     @Test

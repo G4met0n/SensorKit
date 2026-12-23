@@ -43,3 +43,9 @@ Download the prebuilt debug APK from the [Releases](../../releases) page or dire
 ./gradlew testDebugUnitTest
 ./gradlew assembleDebug
 ```
+
+## Contributing
+Contributions, bug reports, and feature requests are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on building locally, running unit tests, and opening pull requests.
+
+## License
+Licensed under the [MIT License](LICENSE).

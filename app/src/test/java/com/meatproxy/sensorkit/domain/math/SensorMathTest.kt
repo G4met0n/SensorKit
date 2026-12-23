@@ -91,8 +91,8 @@ class SensorMathTest {
 
     @Test
     fun formatCoordinateDms_formatsHemispheresAccurately() {
-        assertEquals("50° 04' 31.8\" N", SensorMath.formatCoordinateDms(50.0755, isLatitude = true))
-        assertEquals("14° 26' 16.1\" E", SensorMath.formatCoordinateDms(14.4378, isLatitude = false))
+        assertEquals("35° 40' 34.3\" N", SensorMath.formatCoordinateDms(35.6762, isLatitude = true))
+        assertEquals("139° 39' 01.1\" E", SensorMath.formatCoordinateDms(139.6503, isLatitude = false))
         assertEquals("33° 52' 07.7\" S", SensorMath.formatCoordinateDms(-33.8688, isLatitude = true))
         assertEquals("122° 25' 09.8\" W", SensorMath.formatCoordinateDms(-122.4194, isLatitude = false))
     }
